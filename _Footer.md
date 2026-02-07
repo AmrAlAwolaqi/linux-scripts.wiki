@@ -1,1 +1,0 @@
-**By Amr Al-Awolaqi**
